@@ -12,7 +12,7 @@ while True:
 
     choice = input("Enter choice: ")
 
-    # Musa  - Initialize file (mode: x / w)
+    # StudentA  - Initialize file (mode: x / w)
     if choice == "1":
         try:
             with open(file_name, "x") as f:  
